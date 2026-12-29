@@ -1,0 +1,12 @@
+{
+  "name": "remote-lab-server",
+  "version": "1.0.0",
+  "description": "WebSocket relay server for device pairing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
